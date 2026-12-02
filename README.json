@@ -111,7 +111,7 @@
                 "open_issues": 1,
                 "owner": "sxfly99",
                 "repo": "AGIDefect-4K",
-                "stars": 4,
+                "stars": 5,
                 "topics": []
               },
               "first_seen": "2026-08-28T04:08:33.742Z"
@@ -309,7 +309,7 @@
                 "open_issues": 4,
                 "owner": "hzlsaber",
                 "repo": "SIDA",
-                "stars": 168,
+                "stars": 169,
                 "topics": []
               },
               "first_seen": "2026-08-28T04:08:33.742Z"
@@ -872,7 +872,7 @@
                     "open_issues": 2,
                     "owner": "Ant0ny44",
                     "repo": "IncreFA",
-                    "stars": 6,
+                    "stars": 7,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T04:08:33.742Z"
@@ -1059,7 +1059,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T09:19:29.213Z",
+    "last_updated": "2026-12-02T15:59:47.913Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated collection of the latest research and resources on AI-Generated Image and Video Detection.",
@@ -1067,11 +1067,11 @@
       "id": 1192211679,
       "language": null,
       "license": "Apache-2.0",
-      "last_commit": "2026-12-01T02:28:24Z",
+      "last_commit": "2026-12-02T02:05:38Z",
       "open_issues": 8,
       "owner": "ant-research",
       "repo": "Awesome-AIGC-Image-Video-Detection",
-      "stars": 508,
+      "stars": 510,
       "topics": [
         "ai-generated-detection",
         "ai-generated-image-detection",
@@ -1080,7 +1080,7 @@
         "multimodal-large-language-models"
       ]
     },
-    "original_repository_sha": "d1e6da6e30a623871c5ab4056e21585444126438",
+    "original_repository_sha": "9c143b815913585962f120e3d0ae1acf26e0781f",
     "enhanced_repository": "enhansome/enhansome-Awesome-AIGC-Image-Video-Detection",
     "enhanced_repository_description": null,
     "title": "Awesome AIGC Image/Video Detection with stars"
