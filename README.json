@@ -13,10 +13,10 @@
             "description": null,
             "homepage": null,
             "id": 1411374190,
-            "language": "HTML",
+            "language": "CSS",
             "license": null,
-            "last_commit": "2026-11-25T07:32:22Z",
-            "open_issues": 1,
+            "last_commit": "2026-12-08T12:53:13Z",
+            "open_issues": 2,
             "owner": "YuZijian",
             "repo": "WildAIGC-Bench",
             "stars": 17,
@@ -40,7 +40,7 @@
             "open_issues": 11,
             "owner": "shilinyan99",
             "repo": "AIDE",
-            "stars": 351,
+            "stars": 355,
             "topics": []
           },
           "first_seen": "2026-11-06T00:55:25.718Z"
@@ -107,7 +107,7 @@
                 "id": 1297057472,
                 "language": null,
                 "license": null,
-                "last_commit": "2026-07-11T02:56:01Z",
+                "last_commit": "2026-12-21T09:24:51Z",
                 "open_issues": 1,
                 "owner": "sxfly99",
                 "repo": "AGIDefect-4K",
@@ -132,7 +132,7 @@
                 "open_issues": 1,
                 "owner": "yqli00000",
                 "repo": "CLASP",
-                "stars": 3,
+                "stars": 4,
                 "topics": []
               },
               "first_seen": "2026-08-28T04:08:33.742Z"
@@ -153,7 +153,7 @@
                 "open_issues": 0,
                 "owner": "DreamMr",
                 "repo": "TranX-Adapter",
-                "stars": 19,
+                "stars": 21,
                 "topics": []
               },
               "first_seen": "2026-08-28T04:08:33.742Z"
@@ -174,7 +174,7 @@
                 "open_issues": 3,
                 "owner": "EricTan7",
                 "repo": "VideoVeritas",
-                "stars": 38,
+                "stars": 39,
                 "topics": []
               },
               "first_seen": "2026-08-28T04:08:33.742Z"
@@ -192,10 +192,10 @@
                 "language": "Python",
                 "license": "Apache-2.0",
                 "last_commit": "2026-07-30T14:13:44Z",
-                "open_issues": 2,
+                "open_issues": 3,
                 "owner": "EricTan7",
                 "repo": "Veritas",
-                "stars": 136,
+                "stars": 137,
                 "topics": []
               },
               "first_seen": "2026-08-28T04:08:33.742Z"
@@ -237,7 +237,7 @@
                 "open_issues": 0,
                 "owner": "l8cv",
                 "repo": "BusterX",
-                "stars": 54,
+                "stars": 56,
                 "topics": [
                   "aigc",
                   "aigc-detection",
@@ -263,7 +263,7 @@
                 "id": 950679421,
                 "language": "Python",
                 "license": null,
-                "last_commit": "2025-09-24T09:21:20Z",
+                "last_commit": "2027-01-01T14:12:14Z",
                 "open_issues": 7,
                 "owner": "opendatalab",
                 "repo": "FakeVLM",
@@ -309,7 +309,7 @@
                 "open_issues": 4,
                 "owner": "hzlsaber",
                 "repo": "SIDA",
-                "stars": 169,
+                "stars": 171,
                 "topics": []
               },
               "first_seen": "2026-08-28T04:08:33.742Z"
@@ -327,10 +327,10 @@
                 "language": "Python",
                 "license": "Apache-2.0",
                 "last_commit": "2026-02-21T10:46:34Z",
-                "open_issues": 37,
+                "open_issues": 36,
                 "owner": "zhipeixu",
                 "repo": "FakeShield",
-                "stars": 634,
+                "stars": 635,
                 "topics": [
                   "ifdl",
                   "mllm"
@@ -349,6 +349,27 @@
               "children": [
                 {
                   "node_type": "item",
+                  "title": "Where Detectors Fail: Probing Generative Space for Generalizable AI-Generated Image Detection",
+                  "description": "ICML 2026  Detector-Guided Sampling, Hard Examples, Cross-Generator Generalization Code · Detector weights",
+                  "children": [],
+                  "repo_info": {
+                    "archived": false,
+                    "description": "This repository is the official implementation of ICML 2026 Paper \"Where Detectors Fail: Probing Generative Space for Generalizable AI-Generated Image Detection\".",
+                    "homepage": null,
+                    "id": 1247555945,
+                    "language": "Python",
+                    "license": null,
+                    "last_commit": "2026-12-04T09:12:00Z",
+                    "open_issues": 1,
+                    "owner": "Amamiya-C",
+                    "repo": "PROBE-AIGI-Detection",
+                    "stars": 13,
+                    "topics": []
+                  },
+                  "first_seen": "2027-01-02T01:09:51.092Z"
+                },
+                {
+                  "node_type": "item",
                   "title": "Harnessing CLIP and DINO: An Uncertainty-Aware Cascaded Fusion Network for Generalizable Deepfake Image Detection",
                   "description": "Arxiv 2026  UCF-Net, CLIP Semantic + DINO Structural Priors, Layer-wise Expert Aggregation, Entropy-based Uncertainty Fusion, 4M-image Unified Benchmark, Cross-generator Evaluation GitHub",
                   "children": [],
@@ -359,11 +380,11 @@
                     "id": 1300137971,
                     "language": "Python",
                     "license": "NOASSERTION",
-                    "last_commit": "2026-09-13T15:58:18Z",
+                    "last_commit": "2026-12-08T15:48:43Z",
                     "open_issues": 2,
                     "owner": "XavierJiezou",
                     "repo": "UCF-Net",
-                    "stars": 18,
+                    "stars": 19,
                     "topics": []
                   },
                   "first_seen": "2026-09-18T22:26:09.803Z"
@@ -375,7 +396,7 @@
                   "children": [],
                   "repo_info": {
                     "archived": false,
-                    "description": null,
+                    "description": "Fleet: Few Shots Lead Effective AI-generated Image Detection (ICML 2026)",
                     "homepage": null,
                     "id": 1248439447,
                     "language": "Python",
@@ -384,8 +405,13 @@
                     "open_issues": 0,
                     "owner": "ICTMCG",
                     "repo": "Fleet",
-                    "stars": 14,
-                    "topics": []
+                    "stars": 15,
+                    "topics": [
+                      "ai-generated-image-detection",
+                      "benchmark",
+                      "deepfake-detection",
+                      "icml-2026"
+                    ]
                   },
                   "first_seen": "2026-08-28T04:08:33.742Z"
                 },
@@ -405,7 +431,7 @@
                     "open_issues": 1,
                     "owner": "xiaoyu6868",
                     "repo": "PGC",
-                    "stars": 18,
+                    "stars": 20,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T04:08:33.742Z"
@@ -422,10 +448,10 @@
                     "id": 1237419902,
                     "language": null,
                     "license": "MIT",
-                    "last_commit": "2026-05-13T07:02:44Z",
+                    "last_commit": "2026-12-24T04:50:38Z",
                     "open_issues": 1,
                     "owner": "liyih",
-                    "repo": "SEF_AIGC_detection",
+                    "repo": "LACF_AIGC_detection",
                     "stars": 2,
                     "topics": []
                   },
@@ -468,7 +494,7 @@
                     "open_issues": 5,
                     "owner": "grip-unina",
                     "repo": "B-Free",
-                    "stars": 70,
+                    "stars": 72,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T04:08:33.742Z"
@@ -496,7 +522,7 @@
                     "open_issues": 1,
                     "owner": "Litsay",
                     "repo": "RIFT",
-                    "stars": 2,
+                    "stars": 3,
                     "topics": []
                   },
                   "first_seen": "2026-09-08T22:29:59.475Z"
@@ -513,7 +539,7 @@
                     "id": 1316139878,
                     "language": "Python",
                     "license": "Apache-2.0",
-                    "last_commit": "2026-07-30T05:53:24Z",
+                    "last_commit": "2026-12-26T08:45:19Z",
                     "open_issues": 0,
                     "owner": "DMOSCAR-98",
                     "repo": "G2VD",
@@ -538,7 +564,7 @@
                     "open_issues": 15,
                     "owner": "chenhaoxing",
                     "repo": "DeMamba",
-                    "stars": 197,
+                    "stars": 200,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T04:08:33.742Z"
@@ -556,10 +582,10 @@
                     "language": "Python",
                     "license": "NOASSERTION",
                     "last_commit": "2026-04-18T11:17:38Z",
-                    "open_issues": 4,
+                    "open_issues": 5,
                     "owner": "grip-unina",
                     "repo": "WaveRep-SyntheticVideoDetection",
-                    "stars": 33,
+                    "stars": 32,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T04:08:33.742Z"
@@ -580,7 +606,7 @@
                     "open_issues": 2,
                     "owner": "ChristianInterno",
                     "repo": "ReStraV",
-                    "stars": 60,
+                    "stars": 63,
                     "topics": [
                       "aidetection",
                       "aisafety",
@@ -687,7 +713,7 @@
                     "open_issues": 0,
                     "owner": "OmerBenHayun",
                     "repo": "STALL",
-                    "stars": 29,
+                    "stars": 30,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T04:08:33.742Z"
@@ -715,7 +741,7 @@
                     "open_issues": 1,
                     "owner": "roy-ch",
                     "repo": "Dual-Data-Alignment",
-                    "stars": 139,
+                    "stars": 141,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T04:08:33.742Z"
@@ -778,7 +804,7 @@
                     "language": "Python",
                     "license": null,
                     "last_commit": "2024-03-15T06:57:24Z",
-                    "open_issues": 4,
+                    "open_issues": 5,
                     "owner": "chuangchuangtan",
                     "repo": "FreqNet-DeepfakeDetection",
                     "stars": 158,
@@ -802,7 +828,7 @@
                     "open_issues": 27,
                     "owner": "chuangchuangtan",
                     "repo": "NPR-DeepfakeDetection",
-                    "stars": 321,
+                    "stars": 323,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T04:08:33.742Z"
@@ -814,6 +840,27 @@
             },
             {
               "children": [
+                {
+                  "node_type": "item",
+                  "title": "Online Continual AI-Generated Image Detection via Residual Expert Adaptation",
+                  "description": "AAAI 2027  RACE, Low-Rank Residual Experts, Online Continual Learning Code · Weights",
+                  "children": [],
+                  "repo_info": {
+                    "archived": false,
+                    "description": "Official RACE implementation and GenStream benchmark for the AAAI 2027 paper “Online Continual AI-Generated Image Detection via Residual Expert Adaptation”",
+                    "homepage": null,
+                    "id": 1480473608,
+                    "language": "Python",
+                    "license": "MIT",
+                    "last_commit": "2026-12-18T04:00:48Z",
+                    "open_issues": 0,
+                    "owner": "iamwangyabin",
+                    "repo": "RACE",
+                    "stars": 5,
+                    "topics": []
+                  },
+                  "first_seen": "2027-01-02T01:09:51.092Z"
+                },
                 {
                   "node_type": "item",
                   "title": "Preserving Knowledge across Space and Time for Continual Video Deepfake Detection",
@@ -834,27 +881,6 @@
                     "topics": []
                   },
                   "first_seen": "2026-09-08T22:29:59.475Z"
-                },
-                {
-                  "node_type": "item",
-                  "title": "Automated In-the-Wild Data Collection for Continual AI Generated Image Detection",
-                  "description": "arXiv MAD 2026 (ACM Workshop)  Continual Learning, Continual Data Collection GitHub",
-                  "children": [],
-                  "repo_info": {
-                    "archived": false,
-                    "description": null,
-                    "homepage": null,
-                    "id": 1224404052,
-                    "language": "Python",
-                    "license": "Apache-2.0",
-                    "last_commit": "2026-11-26T13:19:21Z",
-                    "open_issues": 0,
-                    "owner": "mever-team",
-                    "repo": "WildFC",
-                    "stars": 5,
-                    "topics": []
-                  },
-                  "first_seen": "2026-11-06T00:55:25.718Z"
                 },
                 {
                   "node_type": "item",
@@ -914,7 +940,7 @@
                     "open_issues": 0,
                     "owner": "Mark-Dou",
                     "repo": "AIGIDetectionBenchmark",
-                    "stars": 10,
+                    "stars": 11,
                     "topics": []
                   },
                   "first_seen": "2026-11-06T00:55:25.718Z"
@@ -958,7 +984,7 @@
                     "open_issues": 2,
                     "owner": "EricTan7",
                     "repo": "VeritasPP",
-                    "stars": 15,
+                    "stars": 16,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T04:08:33.742Z"
@@ -986,7 +1012,7 @@
                     "open_issues": 3,
                     "owner": "EricTan7",
                     "repo": "VideoVeritas",
-                    "stars": 38,
+                    "stars": 39,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T04:08:33.742Z"
@@ -1039,10 +1065,10 @@
                     "language": "Python",
                     "license": "Apache-2.0",
                     "last_commit": "2026-07-30T14:13:44Z",
-                    "open_issues": 2,
+                    "open_issues": 3,
                     "owner": "EricTan7",
                     "repo": "Veritas",
-                    "stars": 136,
+                    "stars": 137,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T04:08:33.742Z"
@@ -1059,7 +1085,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-02T15:59:47.913Z",
+    "last_updated": "2027-01-02T01:09:51.092Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated collection of the latest research and resources on AI-Generated Image and Video Detection.",
@@ -1067,11 +1093,11 @@
       "id": 1192211679,
       "language": null,
       "license": "Apache-2.0",
-      "last_commit": "2026-12-02T02:05:38Z",
-      "open_issues": 8,
+      "last_commit": "2026-12-28T03:14:59Z",
+      "open_issues": 12,
       "owner": "ant-research",
       "repo": "Awesome-AIGC-Image-Video-Detection",
-      "stars": 510,
+      "stars": 528,
       "topics": [
         "ai-generated-detection",
         "ai-generated-image-detection",
@@ -1080,7 +1106,7 @@
         "multimodal-large-language-models"
       ]
     },
-    "original_repository_sha": "9c143b815913585962f120e3d0ae1acf26e0781f",
+    "original_repository_sha": "44901796911f8e8e3ada2a258da246f4263c1082",
     "enhanced_repository": "enhansome/enhansome-Awesome-AIGC-Image-Video-Detection",
     "enhanced_repository_description": null,
     "title": "Awesome AIGC Image/Video Detection with stars"
